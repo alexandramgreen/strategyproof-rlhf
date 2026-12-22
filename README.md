@@ -1,9 +1,21 @@
 # sprlhf: contextual-bandit simulations of strategyproof RLHF
 
 Simulations of Pessimistic Median of MLEs (Kleine Buening et al., NeurIPS 2025)
-against standard RLHF baselines, in the paper's own setting: an offline contextual
+against standard RLHF baselines, through an offline contextual
 bandit with linear rewards and Bradley–Terry comparisons. The experiment asks what
-happens to welfare as a growing share of labelers lie.
+happens to welfare as a growing share of labelers lie, across two different strategies,
+and also tests a unique assumption of the PMoMLE guarantees (i.e., the hyperrectangle
+feature space).
+
+The code for the simulation was AI-generated, but the idea, design, and
+writeup were all by my partner and I. Here's a copy of the writeup:
+https://docs.google.com/document/d/1VcTTiIzNMSSZjjoukMD7u1V35gi0BbzO8PImYRqqKvM/edit?usp=sharing
+
+This is a very simple experiment for PMoMLE, just to gain a more intuitive understanding
+of whether strategyproof RLHF is worth the cost to welfare; the results suggest that
+unless you really don't trust your annotators, it's not.
+
+The instructions and summary below are also AI-generated, but human-reviewed.
 
 ## Quick start
 
