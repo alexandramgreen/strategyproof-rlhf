@@ -8,8 +8,8 @@ and also tests a unique assumption of the PMoMLE guarantees (i.e., the hyperrect
 feature space).
 
 The code for the simulation was AI-generated, but the idea, design, and
-writeup were all by my partner and I. Here's a copy of the writeup:
-https://docs.google.com/document/d/1VcTTiIzNMSSZjjoukMD7u1V35gi0BbzO8PImYRqqKvM/edit?usp=sharing
+writeup were all by my partner and myself. Here's a copy of the writeup:
+https://docs.google.com/document/d/1Y0WWw7l0eF0LDh6BK8gBfIakfWTOSNOwb1kCnmGsh2A/edit?usp=sharing
 
 This is a very simple experiment for PMoMLE, just to gain a more intuitive understanding
 of whether strategyproof RLHF is worth the cost to welfare; the results suggest that
